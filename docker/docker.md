@@ -1,0 +1,24 @@
+# DOCKER
+
+- **docker build -t {{image_name}} -f {{./Dockerfile_path}} .**
+- **docker run -it -p {{local_port}}:{{docker_port}}  --network {{network_name}} -v '{{volume_path}}' {{image_name}}**
+- **docker history {{ docker_image }}**
+- **docker system df**
+- **docker cp {{path/file/origin}} {{ name_container }}:{{/path/file/destiny}}**
+- **docker ps -a** -->  View all runing/existed containers 
+- **docker –version** -->  Check Docker version
+- **docker info** -->  Docker engine details
+- **docker –help** -->  Docker Help
+- **docker login** -->  Login to Docker-hub from CLI
+- **docker system df** -->  Docker disc usage
+- **docker images** -->  View images in server
+- **docker pull** -->  Pull image from DOCKER HUB
+- **docker rmi {{image name/id}}** -->  Remove docker image
+- **docker stop ,start ,restart** --> Stop, Start, restart a container
+- **docker pause {{name/id}}** --> unpause, pause container 
+- **docker rm {{name/id}}** --> Delete stopped container
+- **docker rm –f {{name/id}}** --> Force delete running container
+- **docker system prune** --> Remove all stopped containers 
+- **docker logs {{name/id}}** --> who are access the containers     
+- **docker top {{name/id}}** --> Task manger inside container                                
+- **docker stats** --> LIVE all running CONTAINERS spec( CPU, mem usage ,limit\,network,pids, with ID’s)
